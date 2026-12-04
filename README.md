@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3921-score-validator) |
 ## Simulation
 |  |
 | ------- |
@@ -62,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3921-score-validator) |
 ## Array
 |  |
 | ------- |
@@ -90,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3921-score-validator](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3921-score-validator) |
 ## Recursion
 |  |
 | ------- |
