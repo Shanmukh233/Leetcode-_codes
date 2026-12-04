@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -115,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0821-shortest-distance-to-a-character](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0821-shortest-distance-to-a-character) |
 | [2109-adding-spaces-to-a-string](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
