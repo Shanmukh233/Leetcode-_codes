@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2180-count-integers-with-even-digit-sum](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -38,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -57,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [2717-semi-ordered-permutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2717-semi-ordered-permutation/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
