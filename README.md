@@ -60,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2352-equal-row-and-column-pairs](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [2717-semi-ordered-permutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2717-semi-ordered-permutation/) | Easy |
+| [2899-last-visited-integers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2899-last-visited-integers) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
@@ -89,6 +90,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2293-min-max-game](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2293-min-max-game/) | Easy |
 | [2352-equal-row-and-column-pairs](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2717-semi-ordered-permutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2717-semi-ordered-permutation/) | Easy |
+| [2899-last-visited-integers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2899-last-visited-integers) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
