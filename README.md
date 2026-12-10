@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0079-word-search) |
 | [0394-decode-string](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0394-decode-string) |
 | [0415-add-strings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0415-add-strings/) | Easy |
+| [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0821-shortest-distance-to-a-character](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0821-shortest-distance-to-a-character) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -77,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0419-battleships-in-a-board) |
 | [0566-reshape-the-matrix](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0566-reshape-the-matrix/) | Easy |
+| [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0821-shortest-distance-to-a-character](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0821-shortest-distance-to-a-character) |
 | [0989-add-to-array-form-of-integer](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
@@ -138,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0049-group-anagrams](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0128-longest-consecutive-sequence) |
+| [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1399-count-largest-group](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1399-count-largest-group) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -180,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
+| [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
@@ -204,4 +208,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0020-valid-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
