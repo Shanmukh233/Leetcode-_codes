@@ -179,12 +179,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0419-battleships-in-a-board) |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 ## Union-Find
 |  |
 | ------- |
@@ -212,4 +214,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
+## Tree
+|  |
+| ------- |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+## Binary Tree
+|  |
+| ------- |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 <!---LeetCode Topics End-->
