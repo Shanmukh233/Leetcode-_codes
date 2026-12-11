@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0394-decode-string](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0394-decode-string) |
 | [0415-add-strings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0415-add-strings/) | Easy |
+| [0433-minimum-genetic-mutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0433-minimum-genetic-mutation) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0821-shortest-distance-to-a-character](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0821-shortest-distance-to-a-character) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -142,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0128-longest-consecutive-sequence) |
+| [0433-minimum-genetic-mutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0433-minimum-genetic-mutation) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1399-count-largest-group](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1399-count-largest-group) |
@@ -187,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
+| [0433-minimum-genetic-mutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0433-minimum-genetic-mutation) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -217,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
+| [0433-minimum-genetic-mutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0433-minimum-genetic-mutation) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 ## Tree
 |  |
