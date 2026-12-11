@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0079-word-search) |
+| [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0394-decode-string](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0394-decode-string) |
 | [0415-add-strings](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0415-add-strings/) | Easy |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
@@ -139,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0049-group-anagrams) |
+| [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0128-longest-consecutive-sequence) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -183,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
@@ -213,6 +216,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bidirectional Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0127-word-ladder) |
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 ## Tree
 |  |
