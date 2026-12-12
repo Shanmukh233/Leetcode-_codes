@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2180-count-integers-with-even-digit-sum](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
 ## String
@@ -102,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3921-score-validator](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3921-score-validator) |
 ## Recursion
 |  |
@@ -163,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0056-merge-intervals/) | Medium |
 | [1030-matrix-cells-in-distance-order](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1030-matrix-cells-in-distance-order) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2099-find-subsequence-of-length-k-with-the-largest-sum/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -230,4 +233,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
