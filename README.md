@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2180-count-integers-with-even-digit-sum](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3894-traffic-signal-color) |
@@ -104,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3921-score-validator](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3921-score-validator) |
 ## Recursion
@@ -155,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2295-replace-elements-in-an-array](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2295-replace-elements-in-an-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3483-unique-3-digit-even-numbers) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -217,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1399-count-largest-group](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1399-count-largest-group) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -244,4 +248,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0841-keys-and-rooms) |
+## Number Theory
+|  |
+| ------- |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3591-check-if-any-element-has-prime-frequency) |
 <!---LeetCode Topics End-->
