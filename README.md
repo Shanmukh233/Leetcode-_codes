@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0989-add-to-array-form-of-integer](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1030-matrix-cells-in-distance-order) |
+| [1267-count-servers-that-communicate](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1267-count-servers-that-communicate) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1646-get-maximum-in-generated-array](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1646-get-maximum-in-generated-array) |
 | [1806-minimum-number-of-operations-to-reinitialize-a-permutation](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/1806-minimum-number-of-operations-to-reinitialize-a-permutation/) | Medium |
@@ -133,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0566-reshape-the-matrix](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1030-matrix-cells-in-distance-order) |
+| [1267-count-servers-that-communicate](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1267-count-servers-that-communicate) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [2352-equal-row-and-column-pairs](https://github.com/Shanmukh233/Leetcode-_codes/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -193,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0419-battleships-in-a-board) |
 | [0841-keys-and-rooms](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0841-keys-and-rooms) |
+| [1267-count-servers-that-communicate](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1267-count-servers-that-communicate) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 ## Breadth-First Search
 |  |
@@ -203,12 +206,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0752-open-the-lock](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0752-open-the-lock) |
 | [0841-keys-and-rooms](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0994-rotting-oranges) |
+| [1267-count-servers-that-communicate](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1267-count-servers-that-communicate) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0200-number-of-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1267-count-servers-that-communicate) |
 ## Enumeration
 |  |
 | ------- |
@@ -221,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1267-count-servers-that-communicate](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1267-count-servers-that-communicate) |
 | [1399-count-largest-group](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/1399-count-largest-group) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shanmukh233/Leetcode-_codes/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Bracket Sequences
